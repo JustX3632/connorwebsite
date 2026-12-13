@@ -13,7 +13,9 @@ nav{
     padding-right: .2vw;
     padding-bottom: 1px; 
     text-align: left;
-    
+    position: relative;
+    z-index: 10;
+    overflow: visible;
 }
 
 h1{
@@ -84,4 +86,56 @@ ol{
     width: extend-to-zoom;
     zoom: 1.0;
 }
+/* Dropdown Button */
+.dropbtn {
+  background-color: #231625;
+  color: white;
+  padding: 1px;
+  font-size: 16px;
+  border: none;
+}
 
+/* The container <div> - needed to position the dropdown content */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+/* Dropdown Content (Hidden by Default) */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #312933;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+/* Links inside the dropdown */
+.dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+/* Change color of dropdown links on hover */
+.dropdown-content a:hover {background-color: #7727a5;}
+
+/* Show the dropdown menu on hover */
+.dropdown:hover .dropdown-content {display: block;}
+
+/* Change the background color of the dropdown button when the dropdown content is shown */
+.dropdown:hover .dropbtn {background-color: #3e8e41;}
+
+img {
+    width: 50px;
+    height: 50px;
+}
+
+.topbar{
+    display: inline-block;
+    text-align: center;
+    padding-left: 60vw;
+    font-size: 1.5em;
+}
